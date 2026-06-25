@@ -1,0 +1,14 @@
+# 不要提交敏感信息
+settings.json
+*.key
+*.pem
+*.token
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

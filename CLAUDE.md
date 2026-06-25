@@ -91,11 +91,8 @@
 ## 已知错误（每次回忆）
 
 - 看不见图绝不编造内容（2026-06-15 教训）
-- Bridge token：`cowork-vm-2026`（字母o，不是数字0）
-- Bridge 的 SYSTEM 账户看不到用户级环境变量
-- `SetEnvironmentVariable` 要写 User 作用域
-- npm 全局路径：`D:\DailyTool\StudyTool\AI\npm-global\`
-- Clash 代理：`127.0.0.1:7897`
+- `SetEnvironmentVariable` 要写 User 作用域，SYSTEM 账户看不到用户级环境变量
+- 不给浏览器截图里的密码/验证码（那是真的安全隐患）
 - 不给浏览器截图里的密码/验证码（那是真的安全隐患）
 - Windows .bat 文件只能用 ASCII——中文乱码根因是 UTF-8 被 cmd.exe 当 GBK 读，chcp 65001 不可靠（2026-06-22 教训）
 - 托盘型工具（gInk 等）启动后无窗口→用户以为坏了，第一条就要说"去右下角找"（2026-06-22 教训）
